@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Login</title>
+</head>
+<body>
+    <h1>Testing Login/Signup Buttons</h1>
+    <button id="signUp">Sign Up</button>
+    <button id="loginUp">Login</button>
+    
+    <script>
+        const signUpBtn = document.getElementById("signUp");
+        const loginUpBtn = document.getElementById("loginUp");
+        
+        console.log("Sign Up button:", signUpBtn);
+        console.log("Login button:", loginUpBtn);
+        
+        if (signUpBtn) {
+            signUpBtn.addEventListener("click", () => {
+                alert("Sign Up button works!");
+            });
+        }
+        
+        if (loginUpBtn) {
+            loginUpBtn.addEventListener("click", () => {
+                alert("Login button works!");
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SRM Bus Tracking</title>
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="https://kit.fontawesome.com/ac42c3b1f7.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="./cssfordriver.css" />
+</head>
+
+<body>
+    <div id="frontPage">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="https://scet.berkeley.edu/wp-content/uploads/8.-SRM-Logo.png" class="logo" alt="SRM" />
+                </a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item"><a class="nav-link" href="https://srmrmp.edu.in/about-srm/srm-in-focus/">About SRM</a></li>
+                        <li class="nav-item"><a class="nav-link" href="https://srmrmp.edu.in/srm-information-centre/">Info Center</a></li>
+                        <li class="nav-item"><a class="nav-link" href="https://srmrmp.edu.in/training-and-placement-cell/">Placement</a></li>
+                        <li class="nav-item"><a class="nav-link" href="https://www.srmist.edu.in/transport-facility/">Transport</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container-fluid hero-section d-flex align-items-center">
+            <div class="row w-100 text-center">
+                <div class="col-12">
+                    <div class="hero-content p-4">
+                        <h1 class="title">SRM <br> BUS-TRACKING<br> Drivers</h1>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0ukpnD9uqkpOCV-i76mwgEUHlqmqLVSDrJQ&s" class="hero-image mb-3" alt="Bus Tracking" />
+                        <br />
+                        <button class="btn btn-custom mr-3" id="signUp"><i class="fas fa-user-plus"></i> Sign Up</button>
+                        <button class="btn btn-custom" id="loginUp"><i class="fas fa-sign-in-alt"></i> Login</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="d-none front-page" id="signUpPage">
+        <div class="container p-5">
+            <h1 class="text-center">Sign Up</h1>
+            <div class="d-flex justify-content-center background">
+                <form class="mt-5" id="form">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" class="form-control width" placeholder="Your Name" />
+                    <p class="error-message" id="errormessage1"></p>
+
+                    <label for="password">Password</label>
+                    <input type="password" id="password" class="form-control width" placeholder="Your Password" />
+                    <p class="error-message" id="errormessage2"></p>
+
+                    <button type="button" class="btn btn-primary mt-3" id="submitSignUp">Sign Up</button>
+                    <button type="button" class="btn btn-secondary mt-3" id="backSignUp">Back</button>
+                    <p class="error-message mt-3" id="submit-error"></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="d-none front-page" id="loginUpPage">
+        <div class="container p-5">
+            <h1 class="text-center">Login</h1>
+            <div class="d-flex justify-content-center background">
+                <form class="mt-5" id="form2">
+                    <label for="names">Name</label>
+                    <input type="text" id="names" class="form-control width" placeholder="Your Name" />
+                    <p class="error-message" id="errormsg1"></p>
+
+                    <label for="passwords">Password</label>
+                    <input type="password" id="passwords" class="form-control width" placeholder="Your Password" />
+                    <p class="error-message" id="errormsg2"></p>
+
+                    <button type="button" class="btn btn-primary mt-3" id="submitLogin">Login</button>
+                    <button type="button" class="btn btn-secondary mt-3" id="backLogin">Back</button>
+                    <p id="success" class="msg mt-3"></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="d-none" id="dashBoard">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm dashboard-nav">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="#">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5oC3sHkOdcy6t7dDaCV1nmq8-D8o-ZGBJ6DuaAK5LOGEZ1YU7LICeHI-lT4TaM_YkFD0&usqp=CAU" class="logo mr-2" alt="SRM" />
+                    <span class="font-weight-bold">Drivers Dashboard</span>
+                </a>
+                
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#dashNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="dashNav">
+                    <ul class="navbar-nav ml-auto align-items-center">
+                        <li class="nav-item mr-3">
+                            <span class="text-muted">Welcome,</span> <span id="dashBoardUserName" class="font-weight-bold text-dark">Driver</span>
+                        </li>
+                        <li class="nav-item">
+                            <button class="btn btn-outline-danger btn-sm" id="dashboardLogOut">Log Out</button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container mt-5" style="max-width: 600px;">
+            
+            <div class="driver-card">
+                <h4 class="text-center mb-4"><i class="fas fa-bus-alt text-warning"></i> Route Control</h4>
+
+                <h5 id="busName" class="text-center text-primary font-weight-bold mb-3">Selected Bus: SRM-42</h5>
+
+                <div class="form-group">
+                    <label for="options" class="font-weight-bold text-muted">Select Bus Number</label>
+                    <select id="options" class="form-control mb-3">
+                        <option selected value="SRM-42">SRM-42</option>
+                        <option value="Bus2">Bus 2</option>
+                    </select>
+                </div>
+
+                <button id="startBtn" class="btn btn-block shadow-sm mb-3">
+                    <i class="fas fa-play"></i> Start Tracking
+                </button>
+
+                <button id="stopBtn" class="btn btn-block shadow-sm">
+                    <i class="fas fa-stop"></i> Stop Tracking
+                </button>
+
+                <div id="status">Status: Idle</div>
+            </div>
+
+            <div class="overcrowded-card">
+                <div class="overcrowded-text">
+                    <i class="fas fa-exclamation-triangle"></i> BUS OVERCROWDED?
+                </div>
+                <button id="overcrowdedBtn" class="btn shadow-sm">
+                    SEND ALERT
+                </button>
+            </div>
+             <div class="delayed-card">
+                <div class="delayed-text">
+                    <i class="fas fa-exclamation-triangle"></i> BUS DELAYED?
+                </div>
+                <button id="delayedBtn" class="btn shadow-sm">
+                    SEND ALERT
+                </button>
+            </div>
+
+            <!-- Lost & Found (Driver) -->
+            <div class="driver-card mt-4">
+                <h4 class="text-center mb-3"><i class="fas fa-search-location text-info"></i> Lost & Found</h4>
+                
+                <!-- Tabs for navigation -->
+                <ul class="nav nav-tabs mb-3" role="tablist">
+                    <li class="nav-item">
+                        <a class="nav-link active" id="lost-items-tab" data-toggle="tab" href="#lostItemsTab" role="tab">
+                            Lost Items Reported
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="found-items-tab" data-toggle="tab" href="#foundItemsTab" role="tab">
+                            Found Items on Bus
+                        </a>
+                    </li>
+                </ul>
+                
+                <!-- Tab Content -->
+                <div class="tab-content">
+                    <!-- Lost Items Tab -->
+                    <div class="tab-pane fade show active" id="lostItemsTab" role="tabpanel">
+                        <p class="text-muted small text-center mb-3">Items lost by students on your bus routes</p>
+                        <div id="studentLostItemsList" class="lost-found-list">
+                            <p class="text-muted small">Loading lost items...</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Found Items Tab -->
+                    <div class="tab-pane fade" id="foundItemsTab" role="tabpanel">
+                        <p class="text-muted small text-center mb-3">Report found items on your bus. Students can then claim them.</p>
+                        <button type="button" class="btn btn-block btn-outline-primary mb-3" id="driverReportFoundBtn">
+                            <i class="fas fa-plus"></i> Report Found Item
+                        </button>
+                        <div id="driverFoundItemsList" class="lost-found-list">
+                            <p class="text-muted small">Found items on your bus will appear here.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Report Found Modal (Driver) -->
+    <div class="modal fade" id="driverReportFoundModal" tabindex="-1" role="dialog">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Report Found Item</h5>
+                    <button type="button" class="close" data-dismiss="modal"><span>&times;</span></button>
+                </div>
+                <div class="modal-body">
+                    <div id="driverReportFoundStatus" class="d-none alert mb-2"></div>
+                    <form id="driverReportFoundForm">
+                        <div class="form-group">
+                            <label>Category</label>
+                            <select id="dfCategory" class="form-control" required>
+                                <option value="">Select</option>
+                                <option value="Bag">Bag</option>
+                                <option value="Phone">Phone</option>
+                                <option value="Wallet">Wallet</option>
+                                <option value="Keys">Keys</option>
+                                <option value="Water Bottle">Water Bottle</option>
+                                <option value="Books/Notes">Books / Notes</option>
+                                <option value="ID Card">ID Card</option>
+                                <option value="Earphones">Earphones</option>
+                                <option value="Umbrella">Umbrella</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Bus</label>
+                            <select id="dfBus" class="form-control" required></select>
+                        </div>
+                        <div class="form-group">
+                            <label>Route</label>
+                            <input type="text" id="dfRoute" class="form-control" placeholder="e.g. Tambaram → Ramapuram" />
+                        </div>
+                        <div class="form-group">
+                            <label>Found at (stop/location)</label>
+                            <input type="text" id="dfFoundAt" class="form-control" placeholder="e.g. Ramapuram stop, Seat 12" />
+                        </div>
+                        <div class="form-group">
+                            <label>Date found</label>
+                            <input type="date" id="dfDate" class="form-control" required />
+                        </div>
+                        <div class="form-group">
+                            <label>Description</label>
+                            <textarea id="dfDescription" class="form-control" rows="2" placeholder="Color, brand, features..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Submit</button>
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Cancel</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="javascriptfordriver.js"></script>
+    <script type="module" src="firebase.js"></script>
+
+</body>
+</html>

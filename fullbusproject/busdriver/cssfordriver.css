@@ -1,0 +1,485 @@
+/* ================== Fonts & Imports ================== */
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+/* ================== Navbar ================== */
+.logo {
+    width: 50px;
+    height: auto;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 500;
+    color: #333;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #cdac00;
+}
+
+/* ================== Hero Section ================== */
+.hero-section {
+    background: url("https://srmrmp.edu.in/wp-content/uploads/2020/02/infra1.jpg") center/cover no-repeat;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.hero-image {
+    width: 80%;
+    max-width: 300px;
+    border-radius: 10px;
+}
+
+/* ================== General Buttons & Forms ================== */
+.btn-custom {
+    font-size: 1.2rem;
+    color: white;
+    background-color: #cdac00;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-custom:hover {
+    background-color: #b89b00;
+    transform: scale(1.05);
+}
+
+/* FIXED: Changed 50vh to 100% width relative to container */
+.width {
+    width: 100%; 
+}
+
+.error-message {
+    color: #dc3545;
+    font-size: 14px;
+}
+
+.msg {
+    color: green;
+    font-size: 14px;
+}
+
+.background {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.front-page {
+    background-image: url("https://t4.ftcdn.net/jpg/09/09/10/05/240_F_909100570_GYr9KqTnw7D5xsTdNS0KOE3p8MO4avNu.jpg");
+    background-size: cover;
+    height: 100vh;
+}
+
+
+/* Bus Selector */
+#options {
+    height: 50px;
+    border: 2px solid #e9ecef;
+    border-radius: 12px;
+    padding: 0 15px;
+    font-size: 1.1rem;
+    color: #495057;
+    background-color: #fff;
+    cursor: pointer;
+    width: 100%;
+}
+
+#options:focus {
+    border-color: #cdac00; /* SRM Gold */
+    box-shadow: 0 0 0 3px rgba(205, 172, 0, 0.2);
+    outline: none;
+}
+
+/* Action Buttons */
+#startBtn, #stopBtn {
+    padding: 15px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    border-radius: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    width: 100%;
+    border: none;
+    color: white;
+}
+
+#startBtn {
+    background: linear-gradient(135deg, #28a745 0%, #218838 100%);
+}
+
+#stopBtn {
+    background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+    margin-top: 15px;
+}
+
+/* Status Indicator */
+#status {
+    background-color: #e3f2fd;
+    color: #0d47a1;
+    font-weight: 600;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+    border-left: 5px solid #0d47a1;
+}
+/* ================== STYLISH LOGIN & SIGN UP PAGE ================== */
+
+/* 1. Background & Layout */
+.front-page {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("https://t4.ftcdn.net/jpg/09/09/10/05/240_F_909100570_GYr9KqTnw7D5xsTdNS0KOE3p8MO4avNu.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 2. The Login Card */
+.background {
+    background-color: rgba(255, 255, 255, 0.95); /* Slight transparency */
+    padding: 50px 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3); /* Deep drop shadow */
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    backdrop-filter: blur(5px); /* Blurs the background image behind the card */
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* 3. Typography */
+#loginUpPage h1, #signUpPage h1 {
+    font-family: 'Playfair Display', serif; /* Elegant font for headers */
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* 4. Input Fields Styling */
+.form-control {
+    background-color: #f7f9fc;
+    border: 2px solid #e1e5eb;
+    border-radius: 12px;
+    padding: 15px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    margin-bottom: 5px; /* Space for error message */
+}
+
+.form-control:focus {
+    background-color: #fff;
+    border-color: #cdac00; /* SRM Gold focus color */
+    box-shadow: 0 0 0 4px rgba(205, 172, 0, 0.1);
+    outline: none;
+}
+
+/* Labels */
+label {
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 8px;
+    display: block;
+    text-align: left;
+    margin-left: 5px;
+}
+
+/* 5. Buttons */
+#submitLogin, #submitSignUp {
+    background: linear-gradient(135deg, #cdac00 0%, #b89b00 100%);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 12px;
+    font-weight: 700;
+    width: 100%;
+    margin-top: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#submitLogin:hover, #submitSignUp:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(205, 172, 0, 0.4);
+}
+
+#backLogin, #backSignUp {
+    background: transparent;
+    color: #666;
+    border: 2px solid #e1e5eb;
+    padding: 12px;
+    border-radius: 12px;
+    font-weight: 600;
+    width: 100%;
+    margin-top: 10px;
+    transition: all 0.3s;
+}
+
+#backLogin:hover, #backSignUp:hover {
+    background-color: #f1f3f5;
+    color: #333;
+    border-color: #d1d5db;
+}
+
+/* 6. Error Messages */
+.error-message {
+    font-size: 0.85rem;
+    color: #dc3545;
+    text-align: left;
+    margin-left: 5px;
+    min-height: 20px; /* Prevents jumping layout */
+}
+/* ================== DRIVER DASHBOARD ================== */
+#dashBoard {
+    background-color: #f4f6f8;
+    min-height: 100vh;
+    padding-bottom: 50px;
+}
+
+.dashboard-nav h3 {
+    font-size: 1.2rem;
+    margin: 0;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Main Cards */
+.driver-card {
+    background: #ffffff;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    padding: 30px;
+    margin-bottom: 20px;
+}
+
+#options {
+    height: 50px;
+    border: 2px solid #e9ecef;
+    border-radius: 10px;
+    padding: 0 15px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+#startBtn, #stopBtn {
+    padding: 15px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border-radius: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border: none;
+    color: white;
+}
+
+#startBtn { background: linear-gradient(135deg, #28a745, #218838); }
+#stopBtn { background: linear-gradient(135deg, #dc3545, #c82333); }
+
+#status {
+    background-color: #e3f2fd;
+    color: #0d47a1;
+    font-weight: 600;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* ================== Overcrowded Alert Section ================== */
+.overcrowded-card {
+    background-color: #fff3f3; /* Light reddish tint */
+    border: 1px solid #ffcccc;
+    border-radius: 15px;
+    padding: 20px 30px;
+    box-shadow: 0 5px 15px rgba(220, 53, 69, 0.1);
+    display: flex;
+    justify-content: space-between; /* Pushes text left and button right */
+    align-items: center; /* Vertically aligns them */
+    margin-top: 20px;
+}
+
+.overcrowded-text {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #dc3545; /* Bootstrap danger red */
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#overcrowdedBtn {
+    font-weight: bold;
+    padding: 10px 25px;
+    font-size: 1rem;
+    border-radius: 50px;
+    background-color: #ffc107;
+    border: none;
+    color: #333;
+    transition: transform 0.2s;
+}
+
+#overcrowdedBtn:hover {
+    background-color: #e0a800;
+    transform: scale(1.05);
+}
+#overcrowdedBtn:active {
+    background-color: #c60000;
+}
+/* ================== Delayed Alert Section ================== */
+.delayed-card {
+    background-color: #fff8e1; /* Light yellow tint */
+    border: 1px solid #ffecb3;
+    border-radius: 15px;
+    padding: 20px 30px;
+    box-shadow: 0 5px 15px rgba(255, 193, 7, 0.1);
+    display: flex;
+    justify-content: space-between; /* Pushes text left and button right */
+    align-items: center; /* Vertically aligns them */
+    margin-top: 20px;
+}
+
+.delayed-text {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #ff9900; /* SRM Gold */
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#delayedBtn {
+    font-weight: bold;
+    padding: 10px 25px;
+    font-size: 1rem;
+    border-radius: 50px;
+    background-color: #ffc107;
+    border: none;
+    color: #333;
+    transition: transform 0.2s;
+}
+
+#delayedBtn:hover {
+    background-color: #e0a800;
+    transform: scale(1.05);
+}
+#delayedBtn:active {
+    background-color: #c60000;
+}
+
+/* ================== Lost & Found (Driver) ================== */
+.lost-found-list {
+    min-height: 80px;
+}
+.lf-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: box-shadow 0.2s ease;
+}
+.lf-card:hover {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.lf-card-body {
+    padding: 0.5rem 0.75rem;
+}
+.lf-found {
+    border-left: 4px solid #17a2b8;
+    background-color: #f0f8fb;
+}
+.lf-lost {
+    border-left: 4px solid #ffc107;
+    background-color: #fffbf0;
+}
+
+/* ================== Report Found Item Modal Select Styling ================== */
+#driverReportFoundForm select.form-control {
+    appearance: menulist !important;
+    -webkit-appearance: menulist !important;
+    -moz-appearance: menulist !important;
+    cursor: pointer !important;
+    min-height: 38px;
+    background-color: white !important;
+    color: #333 !important;
+    font-weight: normal !important;
+    font-size: 1rem !important;
+    pointer-events: auto !important;
+    z-index: 1 !important;
+    position: relative !important;
+    padding: 8px 12px !important;
+    border: 2px solid #e1e5eb !important;
+    border-radius: 8px !important;
+}
+#driverReportFoundForm select.form-control:disabled {
+    pointer-events: none;
+    opacity: 0.6;
+}
+#driverReportFoundForm select.form-control:not(:disabled) {
+    pointer-events: auto !important;
+    cursor: pointer !important;
+}
+#driverReportFoundForm select.form-control option {
+    color: #333 !important;
+    background-color: white !important;
+    padding: 8px;
+    font-weight: normal !important;
+    cursor: pointer !important;
+}
+#driverReportFoundForm select.form-control option:checked,
+#driverReportFoundForm select.form-control option[selected] {
+    color: #333 !important;
+    background-color: #e3f2fd !important;
+    font-weight: normal !important;
+}
+#driverReportFoundForm select.form-control option[value=""] {
+    color: #999 !important;
+}
+#driverReportFoundForm select.form-control:invalid {
+    color: #999 !important;
+}
+#driverReportFoundForm select.form-control:valid,
+#driverReportFoundForm select.form-control:not([value=""]) {
+    color: #333 !important;
+}
+#driverReportFoundForm select.form-control:focus {
+    color: #333 !important;
+    background-color: white !important;
+    border-color: #cdac00;
+    outline: none;
+}

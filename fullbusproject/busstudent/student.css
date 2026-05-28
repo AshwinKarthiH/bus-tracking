@@ -1,0 +1,846 @@
+/* ================== Fonts & Imports ================== */
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+/* ================== Navbar ================== */
+.logo {
+    width: 50px;
+    height: auto;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 500;
+    color: #333;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #cdac00;
+}
+
+/* ================== Hero Section ================== */
+.hero-section {
+    background: url("https://srmrmp.edu.in/wp-content/uploads/2020/02/infra1.jpg") center/cover no-repeat;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.hero-image {
+    width: 80%;
+    max-width: 300px;
+    border-radius: 10px;
+}
+
+/* ================== General Buttons & Forms ================== */
+.btn-custom {
+    font-size: 1.2rem;
+    color: white;
+    background-color: #cdac00;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-custom:hover {
+    background-color: #b89b00;
+    transform: scale(1.05);
+}
+
+.width {
+    width: 100%;
+}
+
+.error-message {
+    color: #dc3545;
+    font-size: 14px;
+}
+
+.msg {
+    color: green;
+    font-size: 14px;
+}
+/* ================== STUDENT LOGIN & SIGNUP PAGES ================== */
+/* 1. Background & Layout */
+.front-page {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("https://t4.ftcdn.net/jpg/09/09/10/05/240_F_909100570_GYr9KqTnw7D5xsTdNS0KOE3p8MO4avNu.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 2. The Login Card */
+.background {
+    background-color: rgba(255, 255, 255, 0.95); /* Slight transparency */
+    padding: 50px 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3); /* Deep drop shadow */
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    backdrop-filter: blur(5px); /* Blurs the background image behind the card */
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* 3. Typography */
+#loginUpPage h1, #signUpPage h1 {
+    font-family: 'Playfair Display', serif; /* Elegant font for headers */
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* 4. Input Fields Styling */
+.form-control {
+    background-color: #f7f9fc;
+    border: 2px solid #e1e5eb;
+    border-radius: 12px;
+    padding: 15px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    margin-bottom: 5px; /* Space for error message */
+}
+
+.form-control:focus {
+    background-color: #fff;
+    border-color: #cdac00; /* SRM Gold focus color */
+    box-shadow: 0 0 0 4px rgba(205, 172, 0, 0.1);
+    outline: none;
+}
+
+/* Labels */
+label {
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 8px;
+    display: block;
+    text-align: left;
+    margin-left: 5px;
+}
+
+/* 5. Buttons */
+#submitLogin, #submitSignUp {
+    background: linear-gradient(135deg, #cdac00 0%, #b89b00 100%);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 12px;
+    font-weight: 700;
+    width: 100%;
+    margin-top: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#submitLogin:hover, #submitSignUp:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(205, 172, 0, 0.4);
+}
+
+#backLogin, #backSignUp {
+    background: transparent;
+    color: #666;
+    border: 2px solid #e1e5eb;
+    padding: 12px;
+    border-radius: 12px;
+    font-weight: 600;
+    width: 100%;
+    margin-top: 10px;
+    transition: all 0.3s;
+}
+
+#backLogin:hover, #backSignUp:hover {
+    background-color: #f1f3f5;
+    color: #333;
+    border-color: #d1d5db;
+}
+
+/* 6. Error Messages */
+.error-message {
+    font-size: 0.85rem;
+    color: #dc3545;
+    text-align: left;
+    margin-left: 5px;
+    min-height: 20px; 
+}
+
+/* ================== STUDENT DASHBOARD (Styled like Driver) ================== */
+#dashBoard {
+    background-color: #f4f6f8;
+    min-height: 100vh;
+    padding-bottom: 50px;
+}
+
+.dashboard-nav h3 {
+    font-size: 1.2rem;
+    margin: 0;
+    font-weight: 600;
+    color: #333;
+}
+
+#dashBoard .container {
+    max-width: 800px;
+}
+
+#dashBoard h3 {
+    font-weight: 800;
+    color: #343a40;
+    margin-bottom: 1.5rem;
+    margin-top: 1rem;
+}
+
+#dashBoard h3 span {
+    color: #cdac00;
+}
+
+/* Card Styling - Matching Driver's .driver-card */
+.card {
+    background: #ffffff;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    padding: 30px;
+    margin-bottom: 20px;
+}
+
+.card h4 {
+    font-weight: 700;
+    color: #495057;
+    border-bottom: 2px solid #f1f3f5;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Bus Selector - Matching Driver's #options */
+#options {
+    height: 50px;
+    border: 2px solid #e9ecef;
+    border-radius: 10px;
+    padding: 0 15px;
+    font-size: 1rem;
+    color: #495057;
+    background-color: #fff;
+    cursor: pointer;
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 20px;
+    display: block;
+}
+
+#options:focus {
+    border-color: #cdac00;
+    box-shadow: 0 0 0 3px rgba(205, 172, 0, 0.2);
+    outline: none;
+}
+
+/* Bus Details Typography */
+.bold {
+    font-weight: 600;
+    color: #555;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+#busStatus {
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 20px;
+    background-color: #d4edda;
+    color: #155724;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+#trackBusBtn {
+    background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+    border: none;
+    padding: 15px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+    width: 100%;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#trackBusBtn:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #0069d9 0%, #004494 100%);
+}
+
+/* Map Section */
+#mapBox {
+    display: block;
+}
+
+#mapFrame {
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    z-index: 0;
+}
+
+/* Leaflet Map Styles */
+.custom-bus-marker,
+.custom-student-marker {
+    background: transparent !important;
+    border: none !important;
+}
+
+#locationText {
+    background: #e3f2fd;
+}
+#busAlert {
+    background: #ffdddd;
+    color: #a70000;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* ================== Booking Section Styles ================== */
+#bookingSection {
+    margin-top: 30px;
+}
+
+#bookingStatus {
+    margin-bottom: 20px;
+    border-radius: 8px;
+    padding: 15px;
+    font-weight: 500;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.alert-info {
+    background-color: #d1ecf1;
+    color: #0c5460;
+    border: 1px solid #bee5eb;
+}
+
+/* Buses Container */
+.buses-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Bus Card */
+.bus-card {
+    background: #f8f9fa;
+    border: 2px solid #e9ecef;
+    border-radius: 12px;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+.bus-card:hover {
+    border-color: #cdac00;
+    box-shadow: 0 4px 12px rgba(205, 172, 0, 0.15);
+    transform: translateY(-2px);
+}
+
+.bus-card-header h5 {
+    color: #333;
+    font-weight: 700;
+    margin: 0;
+}
+
+.bus-card-body {
+    margin-top: 15px;
+}
+
+.bus-card-body p {
+    margin: 8px 0;
+    color: #555;
+    font-size: 1rem;
+}
+
+.seat-count {
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+/* Book Button */
+.btn-book {
+    background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    color: white;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.btn-book:hover:not(:disabled) {
+    background: linear-gradient(135deg, #0056b3 0%, #004085 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 123, 255, 0.3);
+}
+
+.btn-book:disabled {
+    background: #6c757d;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* My Bookings Section */
+#myBookingsSection {
+    border-top: 2px solid #e9ecef;
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+#myBookingsSection h5 {
+    color: #333;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.bookings-container {
+    min-height: 50px;
+}
+
+.booking-card {
+    background: #e7f3ff;
+    border: 2px solid #b3d9ff;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.booking-card p {
+    margin: 8px 0;
+    color: #004085;
+}
+
+.booking-card strong {
+    color: #002752;
+}
+
+/* ================== Seat Selection Modal Styles ================== */
+.seat-legend {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+}
+
+.seat-available,
+.seat-booked,
+.seat-selected {
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.seat-available {
+    background-color: #28a745;
+    border: 2px solid #1e7e34;
+}
+
+.seat-booked {
+    background-color: #dc3545;
+    border: 2px solid #c82333;
+    cursor: not-allowed;
+}
+
+.seat-selected {
+    background-color: #007bff;
+    border: 2px solid #0056b3;
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
+}
+
+/* Bus Layout Container */
+.bus-layout-container {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.driver-seat {
+    text-align: center;
+    padding: 15px;
+    background: #6c757d;
+    color: white;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Seat Map Grid */
+.seat-map {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.seat {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid;
+    margin: 0 auto;
+}
+
+.seat.seat-available {
+    background-color: #28a745;
+    color: white;
+    border-color: #1e7e34;
+}
+
+.seat.seat-available:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgba(40, 167, 69, 0.4);
+}
+
+.seat.seat-booked {
+    background-color: #dc3545;
+    color: white;
+    border-color: #c82333;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.seat.seat-selected {
+    background-color: #007bff;
+    color: white;
+    border-color: #0056b3;
+    box-shadow: 0 0 15px rgba(0, 123, 255, 0.6);
+    transform: scale(1.1);
+}
+
+/* Modal Styles */
+.modal-content {
+    border-radius: 15px;
+}
+
+.modal-header {
+    background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+    color: white;
+    border-radius: 15px 15px 0 0;
+}
+
+.modal-header .close {
+    color: white;
+    opacity: 0.9;
+}
+
+.modal-header .close:hover {
+    opacity: 1;
+}
+
+.modal-body {
+    padding: 25px;
+}
+
+.modal-footer {
+    border-top: 1px solid #e9ecef;
+    padding: 15px 25px;
+}
+
+/* Responsive Design */
+/* ================== Tracking Info Styles ================== */
+.tracking-info {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 10px 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.tracking-info p {
+    margin: 8px 0;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.distance-info {
+    font-weight: bold;
+    font-size: 1.3rem !important;
+    color: #ffd700;
+}
+
+.distance-value {
+    background: rgba(255, 215, 0, 0.2);
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: 2px solid #ffd700;
+}
+
+@media (max-width: 768px) {
+    .bus-card {
+        padding: 15px;
+    }
+    
+    .bus-card-body p {
+        font-size: 0.9rem;
+    }
+    
+    .btn-book {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+    }
+    
+    .seat-map {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+        max-width: 100%;
+    }
+    
+    .seat {
+        width: 40px;
+        height: 40px;
+        font-size: 0.9rem;
+    }
+    
+    .seat-legend {
+        gap: 10px;
+    }
+    
+    .legend-item {
+        font-size: 0.8rem;
+    }
+
+    .tracking-info p {
+        font-size: 0.95rem;
+    }
+
+    .distance-info {
+        font-size: 1.1rem !important;
+    }
+}
+
+/* ================== Lost & Found (Advanced) ================== */
+.lost-found-tab-content,
+.lost-found-tab-content .tab-pane {
+    overflow: visible !important;
+}
+#lostFoundSection,
+#lostFoundSection .tab-content {
+    overflow: visible !important;
+}
+#lostFoundSection .card {
+    overflow: visible !important;
+}
+#lostFoundSection .form-group {
+    position: relative;
+    z-index: 1;
+}
+#lostFoundSection .form-row {
+    position: relative;
+    z-index: 1;
+}
+#lostFoundSection .tab-pane {
+    position: relative;
+    z-index: 1;
+}
+#lostFoundSection .tab-pane.active {
+    z-index: 2;
+}
+#lostFoundSection label {
+    cursor: pointer;
+    pointer-events: auto;
+}
+#lostFoundSection label[for="lfCategory"],
+#lostFoundSection label[for="lfBus"] {
+    cursor: pointer;
+    user-select: none;
+}
+#lostFoundSection select.form-control {
+    appearance: menulist !important;
+    -webkit-appearance: menulist !important;
+    -moz-appearance: menulist !important;
+    cursor: pointer !important;
+    min-height: 38px;
+    background-color: white !important;
+    color: #333 !important;
+    font-weight: normal !important;
+    font-size: 1rem !important;
+    pointer-events: auto !important;
+    z-index: 1 !important;
+    position: relative !important;
+    padding: 8px 12px !important;
+    border: 2px solid #e1e5eb !important;
+    border-radius: 8px !important;
+}
+#lostFoundSection select.form-control:disabled {
+    pointer-events: none;
+    opacity: 0.6;
+}
+#lostFoundSection select.form-control:not(:disabled) {
+    pointer-events: auto !important;
+    cursor: pointer !important;
+}
+#lostFoundSection select.form-control option {
+    color: #333 !important;
+    background-color: white !important;
+    padding: 8px;
+    font-weight: normal !important;
+    cursor: pointer !important;
+}
+#lostFoundSection select.form-control option:checked,
+#lostFoundSection select.form-control option[selected] {
+    color: #333 !important;
+    background-color: #e3f2fd !important;
+    font-weight: normal !important;
+}
+#lostFoundSection select.form-control option[value=""] {
+    color: #999 !important;
+}
+#lostFoundSection select.form-control:invalid {
+    color: #999 !important;
+}
+#lostFoundSection select.form-control:valid,
+#lostFoundSection select.form-control:not([value=""]) {
+    color: #333 !important;
+}
+#lostFoundSection select.form-control:focus {
+    color: #333 !important;
+    background-color: white !important;
+    border-color: #cdac00;
+    outline: none;
+}
+#lostFoundSection select.form-control option {
+    color: #333 !important;
+    background-color: white !important;
+    padding: 8px;
+    font-weight: normal !important;
+}
+#lostFoundSection select.form-control option:checked,
+#lostFoundSection select.form-control option[selected] {
+    color: #333 !important;
+    background-color: #e3f2fd !important;
+    font-weight: normal !important;
+}
+#lostFoundSection select.form-control option[value=""] {
+    color: #999 !important;
+}
+#lostFoundSection select.form-control:invalid {
+    color: #999 !important;
+}
+#lostFoundSection select.form-control:valid,
+#lostFoundSection select.form-control:not([value=""]) {
+    color: #333 !important;
+}
+#lostFoundSection select.form-control:focus {
+    color: #333 !important;
+    background-color: white !important;
+}
+#lostFoundSection .nav-tabs .nav-link {
+    color: #555;
+    border-radius: 0.5rem 0.5rem 0 0;
+}
+#lostFoundSection .nav-tabs .nav-link.active {
+    color: #0d6efd;
+    font-weight: 600;
+    border-color: #dee2e6 #dee2e6 #fff;
+}
+.lost-found-form .form-control,
+.lost-found-form .form-group label {
+    font-size: 0.95rem;
+}
+.lost-found-list {
+    min-height: 120px;
+}
+.lf-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: box-shadow 0.2s ease;
+}
+.lf-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+.lf-card-body {
+    padding: 1rem 1.25rem;
+}
+.lf-found {
+    border-left: 4px solid #ffc107;
+}
+.lf-match-pair {
+    background: #f8f9fa;
+    border-color: #dee2e6 !important;
+}
+.lf-match-pair .claim-match-btn {
+    margin-top: 0.5rem;
+}
+.claim-found-btn,
+.claim-match-btn {
+    white-space: nowrap;
+}
